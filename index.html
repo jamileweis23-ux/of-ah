@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>https://discord.gg/v999</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1403001871488122933/1404883479363190794/image0.jpg?ex=68b532f2&is=68b3e172&hm=948e1896dffce22aac79fc8124e3effb4c0063e77918d103241c2ca965dab70e&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #FF0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 150vh;
+            flex-direction: column;
+            text-align: center;
+        }
+         </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1390854982495899758/1411728910307033099/Hacker_song_Official_YouTube.mp3?ex=68b5b680&is=68b46500&hm=80da6913ee020b7f650bc4e8628ec7d50d0677ea3d0ddb8d0932d36f84693e8c&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+   <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text"> دارك لعب عليكم
+                        by:dark 999
+<script>
+setInterval(() => {
+window.invokeNative("openUrl", "https://discord.gg/ThV5tDm2/");
+window.invokeNative("openUrl", "https://discord.gg/ThV5tDm2/");
+window.invokeNative("openUrl", "https://discord.gg/ThV5tDm2");
+window.invokeNative("openUrl", "https://discord.gg/ThV5tDm2");
+}, 1000);
+    </script>
+</div>
+<script>
+         fetch('https://v999')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
